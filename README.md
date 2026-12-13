@@ -19,7 +19,7 @@ Building practical products, automation workflows and AI-assisted systems.
 | **Frontend** | React · Next.js · React Native · Vue.js · Angular · Electron · Redux · Material UI · Tailwind CSS · Styled Components / System · PDF.js · Slate.js · Plotly |
 | **Backend & APIs** | Node.js · Express · Django · FastAPI · GraphQL · REST APIs · Nginx |
 | **Data** | PostgreSQL · MongoDB · CouchDB · InfluxDB · DGraph · Firestore · FaunaDB · SQL |
-| **Cloud & DevOps** | AWS · GCP · Azure · Docker · Docker Compose · Linux · Vercel · Heroku · GitHub Actions · GitOps |
+| **Cloud & DevOps** | AWS · GCP · Azure · Docker · Docker Compose · Linux · Vercel · Heroku · GitHub Actions · GitOps · OPNsense |
 | **AI & Agentic Workflows** | Multi-agent orchestration · Autonomous coding agents (Claude Code, OpenAI Codex, Hermes Agent) · Prompt & context engineering · Workflow automation |
 | **Quality & Specialties** | Jest · Cypress · React Testing Library · Microservices · Serverless · Blockchain/Web3 · Performance · Security |
 
