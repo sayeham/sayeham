@@ -1,35 +1,40 @@
-### Hi there 👋
+<div align="center">
 
-I’m sayeham, an AI software engineer focused on building practical products, automation workflows, and AI-assisted systems.
+# sayeham
 
-🤔 Think • 🎨 Design • 🛠️ Build • 🚢 Ship • 🔄 Repeat
+### AI Software Engineer · Full-Stack Engineer
 
-### AI Software Engineer Skills
+Building practical products, automation workflows and AI-assisted systems.
 
-- **Programming Languages:** Python, Go, C#, TypeScript, ClojureScript, JavaScript
-- **Frontend:** Vue.js, React.js, React Native, Angular, Electron.js, Redux, Plotly, Slate.js, Styled System, Styled Components, Material UI, Tailwind CSS, React-beautiful-dnd, PDF.js
-- **Backend:** Node.js, Express, Next.js, Python, Django, FastAPI, Nginx, GraphQL, REST APIs
-- **Data:** PostgreSQL, MongoDB, CouchDB, InfluxDB, DGraph, Firestore, FaunaDB, SQL
-- **Testing:** Jest, Cypress, React Testing Library
-- **CI/CD:** GitHub Actions, GitOps
-- **Cloud/DevOps:** AWS, GCP, Azure, Heroku, Vercel, Docker, Docker Compose, Linux, macOS
-- **Technologies:** Serverless Computing, Microservices, Blockchain
-- **AI/LLM Automation:** Hermes Agent, Claude Code, OpenAI Codex, autonomous coding agents, multi-agent orchestration, agentic AI workflows, prompt engineering, AI-assisted software development, workflow automation
+![Focus](https://img.shields.io/badge/Now_Focused_On-Agentic_AI_Workflows-7c3aed?style=for-the-badge)
+![Stack](https://img.shields.io/badge/Core_Stack-TypeScript_·_Python_·_Go-0ea5e9?style=for-the-badge)
 
-<!--
-[![](https://visitcount.itsvg.in/api?id=sayeham&label=Views&color=12&icon=5&pretty=false)](https://github.com/sayeham)
--->
-<!--
-**sayeham/sayeham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</div>
 
-Here are some ideas to get you started:
+## Technical Expertise
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Technologies |
+|---|---|
+| **Languages** | Python · Go · C# · TypeScript · JavaScript · ClojureScript |
+| **Frontend** | React · Next.js · React Native · Vue.js · Angular · Electron · Redux · Material UI · Tailwind CSS · Styled Components / System · PDF.js · Slate.js · Plotly |
+| **Backend & APIs** | Node.js · Express · Django · FastAPI · GraphQL · REST APIs · Nginx |
+| **Data** | PostgreSQL · MongoDB · CouchDB · InfluxDB · DGraph · Firestore · FaunaDB · SQL |
+| **Cloud & DevOps** | AWS · GCP · Azure · Docker · Docker Compose · Linux · Vercel · Heroku · GitHub Actions · GitOps |
+| **AI & Agentic Workflows** | Multi-agent orchestration · Autonomous coding agents (Claude Code, OpenAI Codex, Hermes Agent) · Prompt & context engineering · Workflow automation |
+| **Quality & Specialties** | Jest · Cypress · React Testing Library · Microservices · Serverless · Blockchain/Web3 · Performance · Security |
+
+**Current focus:** agentic engineering — tool-using agent workflows that plan, implement, test and review software, with human-in-the-loop verification.
+
+## GitHub Stats
+
+<div align="center">
+
+[![sayeham's GitHub stats](https://github-readme-stats.vercel.app/api?username=sayeham&show_icons=true&hide_border=true&include_all_commits=true)](https://github.com/sayeham)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sayeham&layout=compact&hide_border=true)](https://github.com/sayeham)
+
+</div>
+
+---
+
+**Think · Design · Build · Ship · Repeat** 🔄
